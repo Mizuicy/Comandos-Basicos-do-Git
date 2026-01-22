@@ -1,0 +1,10 @@
+Comandos Básicos de Git
+git init: Inicializa um novo repositório Git local em sua máquina, criando a estrutura necessária para começar a monitorar os arquivos do projeto.
+
+git add: Prepara as alterações realizadas nos arquivos para o próximo salvamento (commit). É o comando que move os arquivos para a "Staging Area".
+
+git commit -m "mensagem": Registra permanentemente as alterações no histórico do repositório, acompanhadas de uma mensagem descritiva sobre o que foi feito.
+
+git status: Exibe o estado atual do diretório de trabalho, mostrando quais arquivos foram modificados, quais estão na área de preparação e quais ainda não estão sendo monitorados.
+
+git push: Envia os commits realizados no repositório local para um repositório remoto (como GitHub ou GitLab), sincronizando seu trabalho com a nuvem.
